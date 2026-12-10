@@ -28,10 +28,41 @@
                         <span class="menu-item" data-key="t-">Dashboard</span>
                     </a>
                 </li>
+                
 
                 <li>
                     <a class="py-2 font-size-12 has-arrow" href="javascript: void(0);">
-                        <i class="nav-icon fas fa-comments-dollar"></i>
+                        <i class="nav-icon mdi mdi-account-cog-outline"></i>
+                        <span class="menu-item" data-key="t-">Administrator</span>
+                    </a>
+                    <ul class="sub-menu" aria-expanded="false">
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">Applications</a></li>
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">Privileges</a></li>
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">User Setup</a></li>
+                    </ul>
+                </li>
+                
+                <li>
+                    <a class="py-2 font-size-12 has-arrow" href="javascript: void(0);">
+                        <i class="nav-icon mdi mdi-cogs"></i>
+                        <span class="menu-item" data-key="t-">System Paramters</span>
+                    </a>
+                    <ul class="sub-menu" aria-expanded="false">
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">SPFL</a></li>
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">Branch</a></li>
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">Currency</a></li>
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">Holiday</a></li>
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">Product Setup</a></li>
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">EB Lookup</a></li>
+                        <li><a class="font-size-12 py-1" href="javascriot: void(0);" data-key="t-">EB Errors</a></li>
+                    </ul>
+                </li>
+
+
+
+                <li>
+                    <a class="py-2 font-size-12 has-arrow" href="javascript: void(0);">
+                        <i class="nav-icon mdi mdi-message-text-outline"></i>
                         <span class="menu-item" data-key="t-">Laon Operation</span>
                     </a>
                     <ul class="sub-menu" aria-expanded="false">
@@ -43,7 +74,7 @@
 
                 <li>
                     <a class="py-2 font-size-12 has-arrow" href="javascript: void(0);">
-                        <i class="nav-icon mdi mdi-account"></i>
+                        <i class="nav-icon mdi mdi-account-outline"></i>
                         <span class="menu-item" data-key="t-">CSO</span>
                     </a>
                     <ul class="sub-menu" aria-expanded="false">
@@ -54,7 +85,7 @@
 
                 <li>
                     <a class="py-2 font-size-12 has-arrow" href="javascript: void(0);">
-                        <i class="nav-icon bx bxs-wallet-alt"></i>
+                        <i class="nav-icon bx bx-wallet-alt"></i>
                         <span class="menu-item" data-key="t-">Teller</span>
                     </a>
                     <ul class="sub-menu" aria-expanded="false">
