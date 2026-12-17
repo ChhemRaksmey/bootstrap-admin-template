@@ -1,4 +1,4 @@
-@import url(/assets/css2);
+/* @import url(/assets/css2); */
 :root {
   --bs-sidebar-bg: #ffffff;
   --bs-sidebar-border-color: #e9ebef;
@@ -14,7 +14,7 @@
   --bs-sidebar-dark-menu-sub-item-color: #9292a9;
   --bs-sidebar-dark-menu-item-icon-color: #9292a9;
   --bs-sidebar-dark-menu-item-hover-color: #d8d8df;
-  --bs-sidebar-dark-menu-item-active-color: #d8d8df;
+  --bs-sidebar-dark-menu-item-active-color: #776acf;
   --bs-sidebar-dark-menu-item-active-bg-color: #2c2c45;
   --bs-header-bg: #ffffff;
   --bs-header-item-color: #555b6d;
@@ -687,7 +687,7 @@ body[data-layout="horizontal"] .footer {
   margin-right: 10px;
 }
 #sidebar-menu ul li ul.sub-menu li a:hover {
-  color: var(--bs-sidebar-menu-item-hover-color);
+  color: var(--bs-sidebar-menu-item-active-color);
 }
 #sidebar-menu ul li ul.sub-menu li a:hover:before {
   border-color: #776acf;
@@ -1008,14 +1008,14 @@ body[data-sidebar="dark"] #sidebar-menu ul li ul.sub-menu li a:hover:before {
   border-color: var(--bs-sidebar-dark-menu-item-hover-color);
 }
 body[data-sidebar="dark"] #sidebar-menu ul li.mm-active {
-  color: var(--bs-sidebar-dark-menu-item-active-color) !important;
+  color: var(--bs-sidebar-menu-item-active-color) !important;
 }
 body[data-sidebar="dark"] #sidebar-menu ul li.mm-active > a {
   background-color: var(--bs-sidebar-dark-menu-item-active-bg-color);
-  color: var(--bs-sidebar-dark-menu-item-active-color) !important;
+  color: var(--bs-sidebar-menu-item-active-color) !important;
 }
 body[data-sidebar="dark"] #sidebar-menu ul li.mm-active > a .nav-icon {
-  color: var(--bs-sidebar-dark-menu-item-active-color) !important;
+  color: var(--bs-sidebar-menu-item-active-color) !important;
 }
 body[data-sidebar="dark"]
   #sidebar-menu
@@ -1024,7 +1024,7 @@ body[data-sidebar="dark"]
   .mm-show
   .mm-active
   > a {
-  color: var(--bs-sidebar-dark-menu-item-active-color) !important;
+  color: var(--bs-sidebar-menu-item-active-color) !important;
 }
 body[data-sidebar="dark"]
   #sidebar-menu
@@ -4066,7 +4066,7 @@ a.ck.ck-button:not(.ck-disabled):hover {
   border-color: var(--bs-border-color) !important;
 }
 .dropzone {
-  min-height: 230px;
+  /* min-height: 230px; */
   border: 2px dashed var(--bs-gray-400);
   background: var(--bs-card-bg);
   border-radius: 6px;

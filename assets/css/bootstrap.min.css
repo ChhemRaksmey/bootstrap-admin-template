@@ -5227,7 +5227,7 @@ fieldset:disabled .btn {
 }
 .accordion-button:not(.collapsed) {
   color: #6b5fba;
-  background-color: #f1f0fa;
+  /* background-color: #f1f0fa; */
   -webkit-box-shadow: inset 0 -1px 0 var(--bs-border-color);
   box-shadow: inset 0 -1px 0 var(--bs-border-color);
 }
